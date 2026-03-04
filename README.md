@@ -1,4 +1,4 @@
-# -Multimodale-UAV-Datenpipeline-f-r-Objekterkennung
+# Multimodale UAV Datenpipeline for Objekterkennung
 Professionelles Projekt
 
 • Acquisition and processing of multimodal datasets using multispectral UAV imagery from DJI Mavic 3M, along with LiDAR point cloud data and radar data from YellowScan sensors.
